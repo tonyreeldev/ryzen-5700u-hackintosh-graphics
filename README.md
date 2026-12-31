@@ -4,6 +4,8 @@
 
 My notes from one laptop. This is not an official NootedRed project, and there are no drivers here: download them from their authors.
 
+Sound and microphones: see the [audio guide](AUDIO.md).
+
 ## Short answer
 
 I now use **NootedRed 1.0.0-pre-release.4** by steve12311, with `-NRedDisplayFix -NRedVideoFix`. It is a **pre-release** and I have only used it for a few hours, so keep a way back to v0.8.10.

@@ -4,6 +4,8 @@
 
 Son mis notas con un solo portátil. No es un proyecto oficial de NootedRed y aquí no hay drivers: descárgalos de sus autores.
 
+Sonido y micrófonos: mira la [guía de audio](AUDIO.es.md).
+
 ## Respuesta corta
 
 Ahora uso **NootedRed 1.0.0-pre-release.4**, de steve12311, con `-NRedDisplayFix -NRedVideoFix`. Es una **versión preliminar** y solo la he usado unas horas, así que guarda una forma de volver a la v0.8.10.
